@@ -1,4 +1,4 @@
-# Amazon Listing Optimization Workflow
+﻿# Amazon Listing Optimization Workflow
 
 ## 1. Purpose
 
@@ -16,7 +16,7 @@ Before starting, make sure you have the following. The detailed data-collection 
 
 | File / input | Purpose |
 |---|---|
-| `Listing Optimisation.md` | Skill instructions to upload to Claude. |
+| `SKILL.md` | Skill instructions to upload to Claude. |
 | Excel research workbook (`.xlsx`) | Contains the research data used by the analysis modules. |
 | Amazon listing URL | Identifies the product being analyzed. |
 | Product and competitor image ZIP | Required only for Listing Images Optimization. |
@@ -24,9 +24,9 @@ Before starting, make sure you have the following. The detailed data-collection 
 
 ### Where to download the files
 
-Download the skill file and Excel workbook from the team's shared location:
+Download the skill package from this library and obtain the Excel workbook from the team's shared location:
 
-- **Skill file:** [ADD SHARED DOWNLOAD LOCATION]
+- **Skill package:** Download the ZIP from the Listing Optimization skill page. It contains `SKILL.md` and this guide.
 - **Excel workbook:** [ADD SHARED DOWNLOAD LOCATION]
 
 Keep the original filenames and do not edit the skill instructions unless the workflow owner has approved the change.
@@ -82,7 +82,7 @@ Keep the product and competitor images identifiable in the ZIP (for example, by 
 
 Once the research has been collected, the inputs for Claude are:
 
-1. `Listing Optimisation.md` — the skill file.
+1. `SKILL.md` — the skill file.
 2. The completed Excel research workbook.
 3. The Amazon listing URL for the target product.
 4. A ZIP folder containing your listing images and the top three competitors' listing images (for the Listing Images path).
@@ -93,7 +93,7 @@ The README and skill file are shared together as the workflow guide and instruct
 
 1. Open Claude.
 2. Start a new conversation.
-3. Upload `Listing Optimisation.md` (the skill file).
+3. Upload `SKILL.md` (the skill file).
 4. Upload the completed Excel research workbook.
 5. Paste the Amazon product listing URL.
 6. Ask Claude to start the IW Amazon listing analysis workflow.
@@ -122,7 +122,7 @@ The skill instructions identify these required Excel worksheet names:
 
 The workbook may also contain additional tabs used for listing information or image references. Do not rename, remove, or assume the purpose of a worksheet without checking the current skill instructions.
 
-**Important:** Modules 0–7 are eight numbered modules (0, 1, 2, 3, 4, 5, 6 and 7). Their detailed field-by-field analysis instructions are defined in the skill's `references/modules_0_7.md` reference file. Follow that reference for the exact module names, inputs, calculations and outputs.
+**Important:** Modules 0–7 are eight numbered modules (0, 1, 2, 3, 4, 5, 6 and 7). The skill points to `references/modules_0_7.md` for detailed field-by-field instructions. That reference file is currently missing from this package; obtain it from the workflow owner before running the analysis.
 
 ## 7. Choose the optimization path after Modules 0–7
 
@@ -189,7 +189,7 @@ Follow the skill instructions for the exact continuation steps.
 
 The skill file contains specific Amazon main image rules. These rules apply to the main image only. In particular, the skill requires a pure white background, the product to fill at least 85% of the frame, the complete product to be visible, and no text, logos or graphic overlays.
 
-Always refer to the full **Amazon Main Image Compliance Rules** section in `Listing Optimisation.md` before auditing or recommending a main image change.
+Always refer to the full **Amazon Main Image Compliance Rules** section in `SKILL.md` before auditing or recommending a main image change.
 
 ## 12. Troubleshooting
 
@@ -204,17 +204,17 @@ Always refer to the full **Amazon Main Image Compliance Rules** section in `List
 
 ## 13. Before sharing or running the workflow
 
-- [ ] Download the latest `Listing Optimisation.md` skill file.
-- [ ] Download the correct Excel research workbook.
-- [ ] Confirm the Amazon listing URL.
-- [ ] Check that the required Excel worksheets are present.
-- [ ] Upload the skill file and workbook to Claude.
-- [ ] Complete Modules 0–7 in order.
-- [ ] Select the required optimization path.
-- [ ] Upload all additional assets required for that path.
-- [ ] Confirm all uploads before asking Claude to run the visual audit.
+- Download the latest `SKILL.md` skill file.
+- Download the correct Excel research workbook.
+- Confirm the Amazon listing URL.
+- Check that the required Excel worksheets are present.
+- Upload the skill file and workbook to Claude.
+- Complete Modules 0–7 in order.
+- Select the required optimization path.
+- Upload all additional assets required for that path.
+- Confirm all uploads before asking Claude to run the visual audit.
 
 ---
 
-**Workflow owner:** [ADD TEAM / OWNER]  
-**Last updated:** [ADD DATE]
+**Owner:** Impact Wolves  
+**Last Update:** 2026-11-17
