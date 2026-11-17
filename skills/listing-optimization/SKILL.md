@@ -130,45 +130,27 @@ After delivering the consolidated report, present this message:
 
 Your listing images and all competitor images are already in this conversation — no re-uploading needed. Choose how you want to continue:
 
-**1) Generate AI Images with Gemini**
-I'll generate Gemini 2.0 Flash prompts for each recommended image slot right now, using the competitor images and your listing images already in this conversation as visual reference. You test each prompt in Gemini, give feedback, and we refine until every image is approved. No designer needed.
-
-**2) A+ Content Optimization**
+**1) A+ Content Optimization**
 Upload screenshots of your current A+ Content (full scroll) and all competitor A+ Content. I'll run Modules 8–10 for A+ Content and generate a complete module designer brief.
 
-**3) Listing Video Strategy**
+**2) Listing Video Strategy**
 No additional files needed. I'll generate a complete video strategy report — scene breakdown, voiceover script, shot list, and production brief — based on all the data from this session.
 
-**4) Save report and finish**
+**3) Save report and finish**
 Export the full report as a `.docx` file and close out.
 
 Which would you like to do?
 
 ---
 
-**If user chooses Option 1 — Generate AI Images with Gemini:**
-
-Read `Skills/Gemini Listing Image.md` if it is available in the conversation. If it is not
-uploaded, follow the instructions below directly.
-
-Note to the AI: all competitor images and listing images uploaded for Module 8 analysis are
-**already in this conversation**. Do not ask the user to re-upload them. When Step 1
-(Prerequisites) of the Gemini skill asks for reference images, treat them as already satisfied.
-When Step 3A asks for slot-specific reference images, you may pull from the competitor images
-already visible in the conversation — ask the user which competitor image is most relevant for
-each slot rather than asking them to upload again.
-
-Proceed directly to **Step 2 — Present Pain Points Menu** of the Gemini Listing Image skill,
-using the Module 10 output just generated and the images already in the conversation.
-
-**If user chooses Option 2 — A+ Content:**
+**If user chooses Option 1 — A+ Content:**
 Read `references/modules_8_10_aplus.md` and present the screenshot upload instructions
 (same as the original Path B flow from Step 3 of this skill).
 
-**If user chooses Option 3 — Listing Video:**
+**If user chooses Option 2 — Listing Video:**
 Read `references/modules_8_10_video.md` and generate the video strategy report immediately.
 
-**If user chooses Option 4 — Save and finish:**
+**If user chooses Option 3 — Save and finish:**
 Offer the `.docx` export via the docx skill and close out.
 
 ---

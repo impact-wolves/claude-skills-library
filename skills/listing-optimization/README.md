@@ -167,10 +167,9 @@ For the Listing Video path, Claude generates the video strategy report based on 
 
 After the Listing Images analysis and consolidated report are complete, the skill provides further options:
 
-1. **Generate AI Images with Gemini:** Continue with the Gemini Listing Image workflow and use the analyzed listing and competitor images as references.
-2. **A+ Content Optimization:** Move to the A+ Content path.
-3. **Listing Video Strategy:** Move to the Listing Video path.
-4. **Save report and finish:** Export the report as a Word document if the required document-export capability is available.
+1. **A+ Content Optimization:** Move to the A+ Content path.
+2. **Listing Video Strategy:** Move to the Listing Video path.
+3. **Save report and finish:** Export the report as a Word document if the required document-export capability is available.
 
 Follow the skill instructions for the exact continuation steps.
 
@@ -217,5 +216,5 @@ Always refer to the full **Amazon Main Image Compliance Rules** section in `List
 
 ---
 
-**Workflow owner:** [Impact-Wolves]  
-**Last updated:** [2026-11-16]
+**Workflow owner:** [ADD TEAM / OWNER]  
+**Last updated:** [ADD DATE]

@@ -98,7 +98,7 @@ async function renderSkillPage(){
   try{
     const raw=await read(s.path+'README.md');
     document.title=s.title+' - Claude Skills Library';
-    document.querySelector('#detail').innerHTML='<p class="eyebrow">'+esc(s.tag)+'</p>'+skillMarkdown(raw,s)+'<div class="download-panel"><div><strong>Ready to use?</strong><p>Download the skill package and add it to Claude.</p></div><a class="button" href="'+s.zip+'" download>Download skill ZIP -&gt;</a></div>';
+    document.querySelector('#detail').innerHTML='<p class="eyebrow">'+esc(s.tag)+'</p><div class="download-panel"><div><strong>Ready to use?</strong><p>Download the skill package and add it to Claude.</p></div><a class="button" href="'+s.zip+'" download>Download skill ZIP -&gt;</a></div>'+skillMarkdown(raw,s);
   }catch(e){document.querySelector('#detail').textContent='Could not load this skill guide.'}
 }
 if(document.querySelector('#skills'))renderHome();
